@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "162840380937",
+    "project_id": "convertedandroiddemo",
+    "storage_bucket": "convertedandroiddemo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162840380937:android:cacc4ac78d8725f7f8dad8",
+        "android_client_info": {
+          "package_name": "com.sf49ers.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOZc2UPqE-LEsaIp_S1nUziT30uFUrV3k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
